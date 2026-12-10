@@ -36,7 +36,13 @@
     "development": [
       "last 1 chrome version",
       "last 1 firefox version",
-      "last 1 safari version",
+      "last 1 safari version"
     ]
+  },
+  "resolutions": {
+    "websocket-driver": "^0.7.5"
+  },
+  "overrides": {
+    "websocket-driver": "^0.7.5"
   }
 }
